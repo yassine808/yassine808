@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yassine808/yassine808/main/assets/terminal.svg" alt="Terminal: cat now.txt — building Facturio, automating Windows with PowerShell and Python, 359 skills in Claude Code" />
+  <img src="https://raw.githubusercontent.com/yassine808/yassine808/main/assets/terminal.svg" alt="Terminal: cat projects.txt — Vault, Facturio, Camera Tracker, Tetris 3D, DataGuard, MarHist, OpenCode Remote" />
 </p>
 
 <h3 align="center">🎓 education</h3>
