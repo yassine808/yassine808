@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yassine808/yassine808/main/assets/terminal.svg" alt="Terminal: cat projects.txt — Vault, Facturio, Camera Tracker, Tetris 3D, DataGuard, MarHist, OpenCode Remote" />
+  <img src="https://raw.githubusercontent.com/yassine808/yassine808/main/assets/terminal.svg" alt="Terminal cycling through whoami, experience and projects: Mohammed Yassine Magri, aznet.ma, ADII, Vault, Facturio, Camera Tracker, Tetris 3D, DataGuard, MarHist, OpenCode Remote" />
 </p>
 
 <h3 align="center">🎓 education</h3>
