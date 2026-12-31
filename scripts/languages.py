@@ -143,6 +143,9 @@ def render(sizes: dict[str, int]) -> str:
 
 def main() -> None:
     tok = token()
+    login = get(f"{API}/user", tok)["login"]
+    if login.lower() != OWNER.lower():
+        raise SystemExit(f"token belongs to {login}, expected {OWNER}; refusing to write stats")
     repos = collect(tok)
     sizes = totals(repos, tok)
     if not sizes:
